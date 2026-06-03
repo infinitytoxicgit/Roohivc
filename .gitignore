@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+downloads/
+*.session
+*.session-journal
+*.db
+quiz_backups/
